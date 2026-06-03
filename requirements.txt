@@ -1,0 +1,2 @@
+websockets==14.1
+ocpp==0.20.0

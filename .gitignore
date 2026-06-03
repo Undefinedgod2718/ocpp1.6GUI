@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.spec.bak
+
+# PyInstaller
+*.manifest
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & local artifacts
+build_log.txt
+*.log
+
+# Agent / local tooling (optional local config)
+.agents/
+skills-lock.json

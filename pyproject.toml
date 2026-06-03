@@ -1,0 +1,18 @@
+[project]
+name = "ocpp1-6gui"
+version = "1.0.1"
+description = "Local OCPP 1.6 Central System test tool with tkinter GUI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ocpp==0.20.0",
+    "websockets==14.1",
+]
+
+[project.scripts]
+ocpp-gui = "main:main"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
